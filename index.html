@@ -1,0 +1,470 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#183c2b">
+    <meta name="description"
+        content="Nature's finest fruits and vegetables, carefully selected and delivered fresh by FRUVEGO.">
+    <title>FRUVEGO — Crafted from Nature's Finest Harvest</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="style.js" defer></script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="#" aria-label="Fruvego home">
+                <img class="brand-logo" src="logo.png" alt="FRUVEGO — Crafted from nature's finest harvest">
+            </a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"
+                aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+                <a class="nav-link active" href="#home">Home</a>
+                <a class="nav-link" href="#wholesale">Wholesale</a>
+                <a class="nav-link" href="#products">Retail</a>
+                <a class="nav-link" href="#premium">Premium Packages</a>
+                <a class="nav-link" href="#categories">Combos</a>
+                <a class="nav-link" href="#about">About</a>
+            </nav>
+            <div class="header-actions">
+                <form class="search-form" role="search">
+                    <label class="sr-only" for="site-search">Search produce</label>
+                    <input id="site-search" type="search" placeholder="Search fresh produce">
+                    <button type="submit" aria-label="Search">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <circle cx="10.8" cy="10.8" r="6.8" />
+                            <path d="m16 16 4.5 4.5" />
+                        </svg>
+                    </button>
+                </form>
+                <a class="icon-button account-link" href="#account" aria-label="Your account">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="12" cy="8" r="3.5" />
+                        <path d="M4.5 20c.7-3.7 3.3-5.7 7.5-5.7s6.8 2 7.5 5.7" />
+                    </svg>
+                </a>
+                <button class="icon-button wishlist-header" type="button" aria-label="Wishlist">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path
+                            d="M20.2 8.7c0 4.1-8.2 9.5-8.2 9.5S3.8 12.8 3.8 8.7a4.2 4.2 0 0 1 7.5-2.6l.7.9.7-.9a4.2 4.2 0 0 1 7.5 2.6Z" />
+                    </svg>
+                </button>
+                <button class="icon-button cart-button" type="button" aria-label="Shopping cart, 0 items">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.5a2 2 0 0 0 2-1.6L21 8H6" />
+                        <circle cx="10" cy="20" r="1" />
+                        <circle cx="18" cy="20" r="1" />
+                    </svg>
+                    <span class="cart-count" aria-live="polite">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="hero" id="home">
+            <div class="hero-inner page-width">
+                <div class="hero-copy">
+                    <p class="eyebrow"><span></span> CRAFTED FROM NATURE'S FINEST HARVEST</p>
+                    <h1>FRESHNESS YOU<br>CAN TASTE. <em>QUALITY</em><br>YOU CAN TRUST.</h1>
+                    <p class="hero-description">Discover nature's finest fruits and vegetables, carefully selected,
+                        beautifully packaged and delivered fresh to your doorstep.</p>
+                    <div class="hero-buttons">
+                        <a class="button button-green" href="#categories">Explore our collection <span
+                                aria-hidden="true">↗</span></a>
+                        <a class="button button-outline" href="#products">Shop now</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-image-wrap">
+                        <img class="hero-image is-active" src="transition/img1.jpg"
+                            alt="Fresh vegetables including carrots, onions, mushrooms and greens">
+                        <img class="hero-image" src="transition/img2.jpg"
+                            alt="Fresh vegetables including cabbage, broccoli, carrots and tomatoes" aria-hidden="true">
+                        <img class="hero-image" src="transition/img3.jpg"
+                            alt="A colorful harvest of fresh vegetables" aria-hidden="true">
+                        <img class="hero-image" src="transition/img4.jpg"
+                            alt="A colorful assortment of fresh fruits and vegetables" aria-hidden="true">
+                        <img class="hero-image" src="transition/img5.jpg"
+                            alt="Fresh vegetables and fruits arranged together" aria-hidden="true">
+                    </div>
+                    <div class="hero-sticker"><span class="sticker-leaf">✳</span><strong>100%</strong><small>farm
+                            fresh</small></div>
+                    <div class="hero-caption"><span class="caption-dot"></span> PICKED FRESH, DELIVERED WITH CARE</div>
+                </div>
+            </div>
+            <div class="hero-bottom page-width">
+                <button class="hero-arrow" type="button" aria-label="Previous hero image">‹</button>
+                <div class="hero-dots" aria-label="Choose hero image">
+                    <button class="is-active" type="button" aria-label="Show vegetables with carrots" aria-pressed="true"></button>
+                    <button type="button" aria-label="Show vegetables with cabbage" aria-pressed="false"></button>
+                    <button type="button" aria-label="Show colorful vegetable harvest" aria-pressed="false"></button>
+                    <button type="button" aria-label="Show fruit and vegetables" aria-pressed="false"></button>
+                    <button type="button" aria-label="Show fresh produce assortment" aria-pressed="false"></button>
+                </div>
+                <button class="hero-arrow" type="button" aria-label="Next hero image">›</button>
+            </div>
+        </section>
+
+        <section class="categories section-pad" id="categories">
+            <div class="page-width">
+                <div class="section-heading centered">
+                    <p class="eyebrow"><span></span> PICK YOUR DAILY GOODNESS <span></span></p>
+                    <h2>Nature's Finest, <em>All in One Place</em></h2>
+                    <p>Everyday favorites and delightful discoveries, straight from the farm.</p>
+                </div>
+                <div class="category-grid">
+                    <a class="category-card" href="#products">
+                        <div class="category-image"><img
+                                src="https://images.unsplash.com/photo-1619566636858-adf3ef46400b?auto=format&fit=crop&w=600&h=460&q=82"
+                                alt="Fresh apples, oranges and grapes"></div>
+                        <div class="category-content"><span class="category-number">01 / FRUIT</span>
+                            <h3>Fresh Fruits</h3>
+                            <p>Sweet, juicy picks for every day.</p><span class="category-link">Explore <b>↗</b></span>
+                        </div>
+                    </a>
+                    <a class="category-card" href="#products">
+                        <div class="category-image"><img
+                                src="https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=600&h=460&q=82"
+                                alt="A variety of fresh green vegetables"></div>
+                        <div class="category-content"><span class="category-number">02 / GREENS</span>
+                            <h3>Fresh Vegetables</h3>
+                            <p>Vibrant goodness for your table.</p><span class="category-link">Explore <b>↗</b></span>
+                        </div>
+                    </a>
+                    <a class="category-card" href="#products">
+                        <div class="category-image"><img
+                                src="https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=600&h=460&q=82"
+                                alt="Colorful exotic fruit selection"></div>
+                        <div class="category-content"><span class="category-number">03 / DISCOVER</span>
+                            <h3>Exotic Fruits</h3>
+                            <p>A little something out of the ordinary.</p><span class="category-link">Explore
+                                <b>↗</b></span>
+                        </div>
+                    </a>
+                    <a class="category-card" href="#products">
+                        <div class="category-image"><img
+                                src="https://images.unsplash.com/photo-1490474418585-ba9bad8fd0ea?auto=format&fit=crop&w=600&h=460&q=82"
+                                alt="A basket of seasonal fresh produce"></div>
+                        <div class="category-content"><span class="category-number">04 / IN SEASON</span>
+                            <h3>Seasonal Produce</h3>
+                            <p>At their best, right now.</p><span class="category-link">Explore <b>↗</b></span>
+                        </div>
+                    </a>
+                    <a class="category-card" href="#premium">
+                        <div class="category-image"><img
+                                src="https://images.unsplash.com/photo-1543168256-418811576931?auto=format&fit=crop&w=600&h=460&q=82"
+                                alt="Premium produce packed for gifting"></div>
+                        <div class="category-content"><span class="category-number">05 / THOUGHTFUL</span>
+                            <h3>Premium Packages</h3>
+                            <p>Beautifully gathered, ready to gift.</p><span class="category-link">Explore
+                                <b>↗</b></span>
+                        </div>
+                    </a>
+                    <a class="category-card" href="#products">
+                        <div class="category-image"><img
+                                src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&h=460&q=82"
+                                alt="A fresh bowl of colorful vegetables"></div>
+                        <div class="category-content"><span class="category-number">06 / BUNDLED</span>
+                            <h3>Vegetable Combos</h3>
+                            <p>Good things, gathered together.</p><span class="category-link">Explore <b>↗</b></span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="promise" id="about">
+            <div class="page-width promise-inner">
+                <div class="promise-intro">
+                    <p class="eyebrow">THE FRUVEGO WAY</p>
+                    <h2>Freshness Is<br><em>Our Promise</em></h2>
+                </div>
+                <div class="promise-feature">
+                    <span class="feature-icon"><svg viewBox="0 0 40 40" aria-hidden="true">
+                            <path
+                                d="M20 33V17M20 22C9 22 7 15 8 7c9 0 14 4 12 15ZM20 18c2-8 7-11 13-11 1 8-3 14-13 15" />
+                        </svg></span>
+                    <h3>Farm-fresh<br>selection</h3>
+                    <p>Picked at just the right moment.</p>
+                </div>
+                <div class="promise-feature">
+                    <span class="feature-icon"><svg viewBox="0 0 40 40" aria-hidden="true">
+                            <path d="m20 5 13 5v9c0 8-5.5 13-13 16C12.5 32 7 27 7 19v-9l13-5Z" />
+                            <path d="m14 20 4 4 8-9" />
+                        </svg></span>
+                    <h3>Quality-checked<br>produce</h3>
+                    <p>Only the best makes it to you.</p>
+                </div>
+                <div class="promise-feature">
+                    <span class="feature-icon"><svg viewBox="0 0 40 40" aria-hidden="true">
+                            <path
+                                d="M7 15h26v19H7zM5 10h30v5H5zM20 10v24M20 10c-9 0-11-8-5-8 4 0 5 8 5 8Zm0 0c0-8 7-11 9-6 2 4-4 6-9 6Z" />
+                        </svg></span>
+                    <h3>Premium<br>packaging</h3>
+                    <p>A little extra care in every box.</p>
+                </div>
+                <div class="promise-feature">
+                    <span class="feature-icon"><svg viewBox="0 0 40 40" aria-hidden="true">
+                            <path d="M4 10h20v18H4zM24 16h7l5 6v6H24z" />
+                            <circle cx="11" cy="30" r="3" />
+                            <circle cx="30" cy="30" r="3" />
+                            <path d="M9 17h10M9 21h7" />
+                        </svg></span>
+                    <h3>Reliable<br>delivery</h3>
+                    <p>Freshness, right to your door.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="products section-pad" id="products">
+            <div class="page-width">
+                <div class="products-heading">
+                    <div class="section-heading">
+                        <p class="eyebrow"><span></span> STRAIGHT FROM THE HARVEST</p>
+                        <h2>Fresh Picks for Your <em>Everyday Needs</em></h2>
+                    </div>
+                    <a class="text-link" href="#categories">View all produce <span>↗</span></a>
+                </div>
+                <div class="product-grid">
+                    <article class="product-card" data-product="Red Apple" data-price="160">
+                        <div class="product-photo"><img
+                                src="https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?auto=format&fit=crop&w=560&h=500&q=84"
+                                alt="Fresh red apple"><span class="product-badge">10%<br>OFF</span><button
+                                class="wish-button" aria-label="Add Red Apple to wishlist">♡</button></div>
+                        <div class="product-info">
+                            <div class="product-category">FRESH FRUITS</div>
+                            <h3>Red Apple</h3>
+                            <div class="product-buy">
+                                <div class="price">₹160 <small>/ kg</small></div>
+                                <div class="quantity-control"><button class="quantity-minus"
+                                        aria-label="Decrease Red Apple quantity">−</button><span>1</span><button
+                                        class="quantity-plus" aria-label="Increase Red Apple quantity">+</button></div>
+                            </div><button class="add-cart">Add to cart <span>+</span></button>
+                        </div>
+                    </article>
+                    <article class="product-card" data-product="Banana" data-price="60">
+                        <div class="product-photo"><img
+                                src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&w=560&h=500&q=84"
+                                alt="Ripe yellow bananas"><button class="wish-button"
+                                aria-label="Add Banana to wishlist">♡</button></div>
+                        <div class="product-info">
+                            <div class="product-category">FRESH FRUITS</div>
+                            <h3>Banana</h3>
+                            <div class="product-buy">
+                                <div class="price">₹60 <small>/ kg</small></div>
+                                <div class="quantity-control"><button class="quantity-minus"
+                                        aria-label="Decrease Banana quantity">−</button><span>1</span><button
+                                        class="quantity-plus" aria-label="Increase Banana quantity">+</button></div>
+                            </div><button class="add-cart">Add to cart <span>+</span></button>
+                        </div>
+                    </article>
+                    <article class="product-card" data-product="Orange" data-price="120">
+                        <div class="product-photo"><img
+                                src="https://images.unsplash.com/photo-1547514701-42782101795e?auto=format&fit=crop&w=560&h=500&q=84"
+                                alt="Juicy fresh orange"><span class="product-badge">15%<br>OFF</span><button
+                                class="wish-button" aria-label="Add Orange to wishlist">♡</button></div>
+                        <div class="product-info">
+                            <div class="product-category">FRESH FRUITS</div>
+                            <h3>Orange</h3>
+                            <div class="product-buy">
+                                <div class="price">₹120 <small>/ kg</small></div>
+                                <div class="quantity-control"><button class="quantity-minus"
+                                        aria-label="Decrease Orange quantity">−</button><span>1</span><button
+                                        class="quantity-plus" aria-label="Increase Orange quantity">+</button></div>
+                            </div><button class="add-cart">Add to cart <span>+</span></button>
+                        </div>
+                    </article>
+                    <article class="product-card" data-product="Carrot" data-price="40">
+                        <div class="product-photo"><img
+                                src="https://images.unsplash.com/photo-1445282768818-728615cc910a?auto=format&fit=crop&w=560&h=500&q=84"
+                                alt="Freshly harvested carrots"><button class="wish-button"
+                                aria-label="Add Carrot to wishlist">♡</button></div>
+                        <div class="product-info">
+                            <div class="product-category">FRESH VEGETABLES</div>
+                            <h3>Carrot</h3>
+                            <div class="product-buy">
+                                <div class="price">₹40 <small>/ kg</small></div>
+                                <div class="quantity-control"><button class="quantity-minus"
+                                        aria-label="Decrease Carrot quantity">−</button><span>1</span><button
+                                        class="quantity-plus" aria-label="Increase Carrot quantity">+</button></div>
+                            </div><button class="add-cart">Add to cart <span>+</span></button>
+                        </div>
+                    </article>
+                    <article class="product-card" data-product="Broccoli" data-price="80">
+                        <div class="product-photo"><img
+                                src="https://images.unsplash.com/photo-1459411621453-7b03977f4bfc?auto=format&fit=crop&w=560&h=500&q=84"
+                                alt="Fresh green broccoli"><span class="product-badge">FARM PICK</span><button
+                                class="wish-button" aria-label="Add Broccoli to wishlist">♡</button></div>
+                        <div class="product-info">
+                            <div class="product-category">FRESH VEGETABLES</div>
+                            <h3>Broccoli</h3>
+                            <div class="product-buy">
+                                <div class="price">₹80 <small>/ kg</small></div>
+                                <div class="quantity-control"><button class="quantity-minus"
+                                        aria-label="Decrease Broccoli quantity">−</button><span>1</span><button
+                                        class="quantity-plus" aria-label="Increase Broccoli quantity">+</button></div>
+                            </div><button class="add-cart">Add to cart <span>+</span></button>
+                        </div>
+                    </article>
+                    <article class="product-card" data-product="Tomato" data-price="50">
+                        <div class="product-photo"><img
+                                src="https://images.unsplash.com/photo-1546094096-0df4bcaaa337?auto=format&fit=crop&w=560&h=500&q=84"
+                                alt="Ripe red tomatoes"><button class="wish-button"
+                                aria-label="Add Tomato to wishlist">♡</button></div>
+                        <div class="product-info">
+                            <div class="product-category">FRESH VEGETABLES</div>
+                            <h3>Tomato</h3>
+                            <div class="product-buy">
+                                <div class="price">₹50 <small>/ kg</small></div>
+                                <div class="quantity-control"><button class="quantity-minus"
+                                        aria-label="Decrease Tomato quantity">−</button><span>1</span><button
+                                        class="quantity-plus" aria-label="Increase Tomato quantity">+</button></div>
+                            </div><button class="add-cart">Add to cart <span>+</span></button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="promo-pair" aria-label="Produce promotions">
+            <div class="page-width promo-grid">
+                <article class="wholesale promo-card" id="wholesale">
+                    <div class="wholesale-copy">
+                        <h2>Freshness in Bulk.<br>Prices That Make Sense.</h2>
+                        <p>For retailers, restaurants, hotels<br>and businesses.</p>
+                        <a class="button button-cream" href="mailto:wholesale@fruvego.com">Explore Wholesale
+                            <span>→</span></a>
+                    </div>
+                    <div class="wholesale-photo"><img
+                            src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=700&h=480&q=86"
+                            alt="Crates of fresh produce for wholesale"></div>
+                </article>
+                <article class="premium promo-card" id="premium">
+                    <div class="premium-copy">
+                        <h2>Freshness, Beautifully Wrapped.</h2>
+                        <p>Premium fruit and vegetable gift hampers<br>for every occasion.</p>
+                        <a class="button button-green" href="#categories">Explore Premium Packages <span>→</span></a>
+                    </div>
+                    <div class="premium-photo"><img
+                            src="https://images.unsplash.com/photo-1543168256-418811576931?auto=format&fit=crop&w=700&h=480&q=86"
+                            alt="A fruit gift hamper with premium packaging"></div>
+                </article>
+            </div>
+        </section>
+
+        <section class="delivery-review section-pad" id="delivery">
+            <div class="page-width delivery-review-grid">
+                <div class="delivery-panel">
+                    <div class="delivery-copy">
+                        <h2>From Our Harvest<br>to Your Home</h2>
+                        <div class="delivery-points">
+                            <div><span class="delivery-check">✓</span><span><b>Fresh &amp; safe
+                                        delivery</b><small>Carefully handled, every step of the way</small></span></div>
+                            <div><span class="delivery-check">✓</span><span><b>Multiple delivery slots</b><small>Pick a
+                                        time that works for you</small></span></div>
+                            <div><span class="delivery-check">✓</span><span><b>Order tracking</b><small>Know when the
+                                        good stuff is on its way</small></span></div>
+                        </div>
+                        <a class="button button-green" href="#products">Learn More <span>→</span></a>
+                    </div>
+                    <div class="delivery-visual">
+                        <div class="delivery-sun"></div>
+                        <div class="delivery-road"></div>
+                        <div class="delivery-van" aria-label="Illustration of a FRUVEGO produce delivery van"
+                            role="img">
+                            <div class="van-top"></div>
+                            <div class="van-body"><span class="van-brand"><b>FRUVEGO</b><small>FRESH TO YOUR
+                                        DOOR</small></span><span class="van-fruit">✳</span></div>
+                            <div class="van-cab"><span class="cab-window"></span><span class="cab-lamp"></span></div>
+                            <div class="van-wheel wheel-one"></div>
+                            <div class="van-wheel wheel-two"></div>
+                        </div>
+                        <div class="delivery-badge"><span>✦</span> FRESHNESS<br>IS ON ITS WAY</div>
+                        <div class="delivery-ground"></div>
+                    </div>
+                </div>
+                <article class="testimonial-panel" aria-label="Customer reviews">
+                    <div class="testimonial-copy" aria-live="polite" aria-atomic="true">
+                        <h2>Freshness That Keeps Customers Coming Back</h2>
+                        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+                        <blockquote>“Absolutely amazing quality! The fruits are so fresh and packaging is premium.
+                            Highly recommended!”</blockquote>
+                        <p class="testimonial-author">— Happy Customer</p>
+                        <div class="testimonial-dots" aria-label="Choose a customer review">
+                            <button class="is-active" type="button" aria-label="Show review 1" aria-pressed="true"></button>
+                            <button type="button" aria-label="Show review 2" aria-pressed="false"></button>
+                            <button type="button" aria-label="Show review 3" aria-pressed="false"></button>
+                        </div>
+                    </div>
+                    <img src="transition/transition%20reviews/customer%201.jpeg"
+                        alt="FRUVEGO customer featured with the customer reviews">
+                    <button class="testimonial-next" type="button" aria-label="Next customer review">›</button>
+                </article>
+            </div>
+        </section>
+        <section class="newsletter-strip">
+            <div class="page-width newsletter-strip-inner">
+                <div class="newsletter-fruit" aria-hidden="true">🍅</div>
+                <div class="newsletter-copy"><span class="newsletter-icon" aria-hidden="true">✉</span>
+                    <div>
+                        <h2>Stay Fresh. Stay Connected.</h2>
+                        <p>Get updates on seasonal harvests, exclusive offers and fresh arrivals.</p>
+                    </div>
+                </div>
+                <form class="newsletter-form"><label class="sr-only" for="newsletter-email">Enter your email
+                        address</label><input id="newsletter-email" type="email" placeholder="Enter your email address"
+                        required><button type="submit">Subscribe</button></form>
+                <div class="newsletter-leaf" aria-hidden="true">❧</div>
+                <p class="newsletter-message" aria-live="polite"></p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" id="footer">
+        <div class="page-width">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <a class="brand footer-logo" href="#home" aria-label="Fruvego home">
+                        <img class="brand-logo" src="logo.png" alt="FRUVEGO — Crafted from nature's finest harvest">
+                    </a>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3><a href="#home">Home</a><a href="#wholesale">Wholesale</a><a
+                        href="#products">Retail</a><a href="#premium">Premium Packages</a><a
+                        href="#categories">Combos</a><a href="#about">About</a>
+                </div>
+                <div class="footer-col">
+                    <h3>Customer Support</h3><a href="#footer">FAQs</a><a href="#footer">Shipping Policy</a><a
+                        href="#footer">Return Policy</a><a href="#footer">Privacy Policy</a><a href="#footer">Terms
+                        &amp; Conditions</a>
+                </div>
+                <div class="footer-col contact-col">
+                    <h3>Contact Us</h3><a href="tel:+919458759806">☎ &nbsp;+91 94587 59806</a><a
+                        href="mailto:support@fruvego.com">✉ &nbsp;support@fruvego.com</a><span>⌖ &nbsp;Dehtora Road
+                        Paschim Puri, Agra - 282001</span>
+                </div>
+                <div class="footer-col social-col">
+                    <h3>Follow Us</h3>
+                    <div class="footer-social"><a href="#facebook" aria-label="Facebook">f</a><a href="#instagram"
+                            aria-label="Instagram">◎</a><a href="#youtube" aria-label="YouTube">▶</a><a href="#x"
+                            aria-label="X">x</a></div>
+                </div>
+            </div>
+            <div class="footer-bottom"><span>© <span id="current-year"></span> FRUVEGO. All Rights
+                    Reserved.</span><span>Fresh. Healthy. Happy.</span></div>
+        </div>
+    </footer>
+</body>
+
+</html>
