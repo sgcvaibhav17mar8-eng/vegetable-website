@@ -511,7 +511,9 @@
     height: 29px;
     border: 1px solid #d8e2ca;
     border-radius: 7px;
+    color-scheme: light;
     color: #1f3822;
+    background: #fff;
     text-align: center;
 }
 
@@ -805,7 +807,9 @@
     padding: 0 8px;
     border: 1px solid #d8e2ca;
     border-radius: 7px;
+    color-scheme: light;
     color: #1f3822;
+    background: #fff;
 }
 
 .remove-inquiry-item {
