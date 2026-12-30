@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183c2b">
+  <title>Admin Dashboard | FRUVEGO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="admin.css">
+  <script type="module" src="src/admin-page.js"></script>
+</head>
+<body class="admin-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html#home" aria-label="FRUVEGO home"><img class="brand-logo" src="logo.png" alt="FRUVEGO"></a>
+      <nav class="primary-nav"><a class="nav-link" href="index.html#home">Home</a><a class="nav-link" href="wholesale.html">Wholesale</a><a class="nav-link" href="account.html">Customer account</a></nav>
+    </div>
+  </header>
+  <main class="admin-main page-width" id="main">
+    <header class="admin-heading"><div><p class="eyebrow">FRUVEGO MANAGEMENT</p><h1>Admin Dashboard</h1><p>Manage catalog products, prices, seasonal months and wholesale orders.</p></div><button id="admin-signout" type="button" hidden>Sign out</button></header>
+    <section class="admin-panel" id="admin-login-panel" aria-labelledby="admin-login-title">
+      <h2 id="admin-login-title">Administrator sign in</h2>
+      <p>Only accounts with an administrator role assigned in Supabase can manage the catalog.</p>
+      <form id="admin-login-form" class="admin-form">
+        <label>Email<input name="email" type="email" autocomplete="username" required></label>
+        <label>Password<input name="password" type="password" autocomplete="current-password" required></label>
+        <button class="admin-primary-button" type="submit">Sign in</button>
+      </form>
+    </section>
+    <p class="admin-message" id="admin-message" role="status" aria-live="polite"></p>
+    <div id="admin-content" hidden>
+      <section class="admin-panel">
+        <div class="admin-section-heading"><div><h2>Product catalog</h2><p>Prices, images and availability are saved to the existing Supabase tables.</p></div></div>
+        <form id="product-form" class="admin-form admin-product-form">
+          <label>Product group<select name="type" id="admin-product-type"><option value="fruits">Wholesale fruit</option><option value="vegetables">Wholesale vegetable</option><option value="seasonal">Seasonal produce</option></select></label>
+          <label>Existing product (optional)<select name="existing-product" id="admin-existing-product"><option value="">Add a new product</option></select></label>
+          <label>Product name<input name="name" required maxlength="160"></label>
+          <label>Category<select name="categoryId" id="admin-category" required></select></label>
+          <label id="seasonal-kind-field" hidden>Seasonal type<select name="productType"><option value="Fruit">Fruit</option><option value="Vegetable">Vegetable</option></select></label>
+          <label id="seasonal-sku-field" hidden>Seasonal SKU<input name="sku" maxlength="80"></label>
+          <label>Variety<input name="variety" maxlength="160"></label>
+          <label>Origin<input name="origin" maxlength="160"></label>
+          <label>Wholesale price<input name="price" type="number" min="0" step="0.01"></label>
+          <label>Minimum quantity<input name="minimumQuantity" type="number" min="0.01" step="any" value="10" required></label>
+          <label>Unit<input name="unit" value="KG" maxlength="24" required></label>
+          <label>Image URL<input name="imageUrl" type="url" placeholder="Upload an image or paste an HTTPS URL"></label>
+          <label>Upload product image<input name="imageFile" type="file" accept="image/*"></label>
+          <label class="admin-check"><input name="isAvailable" type="checkbox" checked> Available</label>
+          <fieldset id="seasonal-month-field" class="seasonal-month-field" hidden><legend>Availability months (verified harvest months only)</legend><div class="month-grid" id="admin-month-grid"></div></fieldset>
+          <div class="admin-form-actions"><button class="admin-primary-button" type="submit">Save product</button><button class="admin-danger-button" id="admin-delete-product" type="button" hidden>Delete product</button><button class="admin-secondary-button" id="admin-clear-form" type="button">Clear form</button></div>
+        </form>
+      </section>
+      <section class="admin-panel">
+        <div class="admin-section-heading"><div><h2>Retail product catalog</h2><p>Manage the existing homepage products and their retail and wholesale prices.</p></div></div>
+        <form id="retail-product-form" class="admin-form admin-product-form">
+          <label>Existing retail product<select name="existing-product" id="admin-retail-existing"><option value="">Add a new product</option></select></label>
+          <label>Product name<input name="name" required maxlength="160"></label>
+          <label>Category<select name="categoryId" id="admin-retail-category" required></select></label>
+          <label>Description<input name="description" maxlength="500"></label>
+          <label>Retail price<input name="retailPrice" type="number" min="0" step="0.01" required></label>
+          <label>Wholesale price<input name="wholesalePrice" type="number" min="0" step="0.01" required></label>
+          <label>Unit<input name="unit" value="KG" maxlength="24" required></label>
+          <label>Image URL<input name="imageUrl" type="url" placeholder="Upload an image or paste an HTTPS URL"></label>
+          <label>Upload product image<input name="imageFile" type="file" accept="image/*"></label>
+          <label class="admin-check"><input name="isAvailable" type="checkbox" checked> Available</label>
+          <div class="admin-form-actions"><button class="admin-primary-button" type="submit">Save retail product</button><button class="admin-danger-button" id="admin-retail-delete" type="button" hidden>Delete product</button><button class="admin-secondary-button" id="admin-retail-clear" type="button">Clear form</button></div>
+        </form>
+      </section>
+      <section class="admin-panel">
+        <div class="admin-section-heading"><div><h2>Wholesale orders</h2><p>Customer delivery information and status updates.</p></div><button class="admin-secondary-button" id="admin-refresh-orders" type="button">Refresh orders</button></div>
+        <div id="admin-orders" class="admin-orders"></div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

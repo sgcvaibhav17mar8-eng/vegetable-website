@@ -1,0 +1,277 @@
+.admin-page {
+  min-height: 100vh;
+  background: #fffdf4;
+}
+
+.admin-page .site-header {
+  background: #183c2b;
+}
+
+.admin-main {
+  width: min(1120px, calc(100% - 32px));
+  padding-top: 40px;
+  padding-bottom: 64px;
+}
+
+.admin-heading,
+.admin-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.admin-heading {
+  margin-bottom: 22px;
+}
+
+.admin-heading h1 {
+  margin: 4px 0 7px;
+  color: #173c20;
+  font-family: var(--serif);
+  font-size: clamp(30px, 5vw, 44px);
+}
+
+.admin-heading p:last-child,
+.admin-section-heading p,
+.admin-panel > p {
+  margin: 0;
+  color: #596752;
+  line-height: 1.55;
+}
+
+.admin-panel {
+  margin: 18px 0;
+  padding: clamp(17px, 3vw, 26px);
+  border: 1px solid #e1e8d4;
+  border-radius: 16px;
+  background: #fffefa;
+  box-shadow: 0 6px 22px #263b1708;
+}
+
+.admin-panel h2 {
+  margin: 0 0 7px;
+  color: #1c3e21;
+  font-family: var(--serif);
+  font-size: 23px;
+}
+
+.admin-section-heading {
+  margin-bottom: 18px;
+}
+
+.admin-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.admin-form label {
+  min-width: 0;
+  display: grid;
+  align-content: start;
+  gap: 6px;
+  color: #31452e;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.admin-form input,
+.admin-form select,
+.admin-order-card select {
+  width: 100%;
+  min-height: 40px;
+  padding: 8px 10px;
+  border: 1px solid #dbe3cf;
+  border-radius: 8px;
+  color: #263a26;
+  background: white;
+  font: inherit;
+  font-weight: 400;
+}
+
+.admin-form input[type="file"] {
+  padding: 6px;
+}
+
+.admin-form .admin-check {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.admin-check input {
+  width: 17px;
+  min-height: 17px;
+  accent-color: #14562b;
+}
+
+.seasonal-month-field {
+  grid-column: 1 / -1;
+  margin: 0;
+  padding: 12px;
+  border: 1px solid #e1e8d4;
+  border-radius: 9px;
+}
+
+.seasonal-month-field legend {
+  padding: 0 6px;
+  color: #31452e;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.month-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.month-grid label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+}
+
+.month-grid input {
+  width: 15px;
+  min-height: 15px;
+  accent-color: #14562b;
+}
+
+.admin-form-actions {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.admin-primary-button,
+.admin-secondary-button,
+.admin-danger-button {
+  min-height: 40px;
+  padding: 9px 16px;
+  border: 1px solid transparent;
+  border-radius: 22px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  background: #003d19;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.admin-secondary-button {
+  border-color: #d7e1ca;
+  color: #244b2c;
+  background: #f4f8e9;
+}
+
+.admin-danger-button {
+  background: #933d2e;
+}
+
+.admin-message {
+  min-height: 22px;
+  color: #345735;
+  font-size: 13px;
+}
+
+.admin-message.is-error {
+  color: #8a3026;
+}
+
+.admin-orders {
+  display: grid;
+  gap: 12px;
+}
+
+.admin-order-card {
+  padding: 14px;
+  border: 1px solid #e1e8d4;
+  border-radius: 10px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(150px, 200px);
+  gap: 10px 18px;
+  color: #344135;
+  font-size: 12px;
+}
+
+.admin-order-card h3 {
+  margin: 0 0 6px;
+  color: #1c3e21;
+  font-size: 14px;
+}
+
+.admin-order-card p {
+  margin: 4px 0;
+  overflow-wrap: anywhere;
+}
+
+.admin-order-items {
+  grid-column: 1 / -1;
+}
+
+.account-tabs {
+  margin-bottom: 17px;
+  display: flex;
+  gap: 8px;
+}
+
+.retail-catalog-status {
+  margin: 18px 0;
+  padding: 18px;
+  border: 1px solid #e1e8d4;
+  border-radius: 12px;
+  color: #355335;
+  background: #f4f8e9;
+  text-align: center;
+}
+
+.retail-catalog-status.is-error {
+  border-color: #e6c6b8;
+  color: #8a3026;
+  background: #fff3ed;
+}
+
+.account-tab {
+  padding: 9px 15px;
+  border: 1px solid #d7e1ca;
+  border-radius: 18px;
+  color: #244b2c;
+  background: white;
+}
+
+.account-tab.is-active {
+  color: white;
+  background: #003d19;
+}
+
+@media (max-width: 600px) {
+  .admin-main {
+    padding-top: 24px;
+  }
+
+  .admin-heading,
+  .admin-section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .admin-form {
+    grid-template-columns: 1fr;
+  }
+
+  .month-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .admin-order-card {
+    grid-template-columns: 1fr;
+  }
+}

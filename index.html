@@ -14,7 +14,8 @@
         href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <script src="style.js" defer></script>
+    <script type="module" src="style.js"></script>
+    <script type="module" src="src/retail-page.js"></script>
 </head>
 
 <body>
@@ -30,7 +31,7 @@
             </button>
             <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
                 <a class="nav-link active" href="#home">Home</a>
-                <a class="nav-link" href="#wholesale">Wholesale</a>
+                <a class="nav-link" href="wholesale.html">Wholesale</a>
                 <a class="nav-link" href="#products">Retail</a>
                 <a class="nav-link" href="#premium">Premium Packages</a>
                 <a class="nav-link" href="#categories">Combos</a>
@@ -47,7 +48,7 @@
                         </svg>
                     </button>
                 </form>
-                <a class="icon-button account-link" href="#account" aria-label="Your account">
+                <a class="icon-button account-link" href="account.html" aria-label="Your account">
                     <svg viewBox="0 0 24 24" aria-hidden="true">
                         <circle cx="12" cy="8" r="3.5" />
                         <path d="M4.5 20c.7-3.7 3.3-5.7 7.5-5.7s6.8 2 7.5 5.7" />
@@ -236,103 +237,8 @@
                     </div>
                     <a class="text-link" href="#categories">View all produce <span>↗</span></a>
                 </div>
-                <div class="product-grid">
-                    <article class="product-card" data-product="Red Apple" data-price="160">
-                        <div class="product-photo"><img
-                                src="https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?auto=format&fit=crop&w=560&h=500&q=84"
-                                alt="Fresh red apple"><span class="product-badge">10%<br>OFF</span><button
-                                class="wish-button" aria-label="Add Red Apple to wishlist">♡</button></div>
-                        <div class="product-info">
-                            <div class="product-category">FRESH FRUITS</div>
-                            <h3>Red Apple</h3>
-                            <div class="product-buy">
-                                <div class="price">₹160 <small>/ kg</small></div>
-                                <div class="quantity-control"><button class="quantity-minus"
-                                        aria-label="Decrease Red Apple quantity">−</button><span>1</span><button
-                                        class="quantity-plus" aria-label="Increase Red Apple quantity">+</button></div>
-                            </div><button class="add-cart">Add to cart <span>+</span></button>
-                        </div>
-                    </article>
-                    <article class="product-card" data-product="Banana" data-price="60">
-                        <div class="product-photo"><img
-                                src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&w=560&h=500&q=84"
-                                alt="Ripe yellow bananas"><button class="wish-button"
-                                aria-label="Add Banana to wishlist">♡</button></div>
-                        <div class="product-info">
-                            <div class="product-category">FRESH FRUITS</div>
-                            <h3>Banana</h3>
-                            <div class="product-buy">
-                                <div class="price">₹60 <small>/ kg</small></div>
-                                <div class="quantity-control"><button class="quantity-minus"
-                                        aria-label="Decrease Banana quantity">−</button><span>1</span><button
-                                        class="quantity-plus" aria-label="Increase Banana quantity">+</button></div>
-                            </div><button class="add-cart">Add to cart <span>+</span></button>
-                        </div>
-                    </article>
-                    <article class="product-card" data-product="Orange" data-price="120">
-                        <div class="product-photo"><img
-                                src="https://images.unsplash.com/photo-1547514701-42782101795e?auto=format&fit=crop&w=560&h=500&q=84"
-                                alt="Juicy fresh orange"><span class="product-badge">15%<br>OFF</span><button
-                                class="wish-button" aria-label="Add Orange to wishlist">♡</button></div>
-                        <div class="product-info">
-                            <div class="product-category">FRESH FRUITS</div>
-                            <h3>Orange</h3>
-                            <div class="product-buy">
-                                <div class="price">₹120 <small>/ kg</small></div>
-                                <div class="quantity-control"><button class="quantity-minus"
-                                        aria-label="Decrease Orange quantity">−</button><span>1</span><button
-                                        class="quantity-plus" aria-label="Increase Orange quantity">+</button></div>
-                            </div><button class="add-cart">Add to cart <span>+</span></button>
-                        </div>
-                    </article>
-                    <article class="product-card" data-product="Carrot" data-price="40">
-                        <div class="product-photo"><img
-                                src="https://images.unsplash.com/photo-1445282768818-728615cc910a?auto=format&fit=crop&w=560&h=500&q=84"
-                                alt="Freshly harvested carrots"><button class="wish-button"
-                                aria-label="Add Carrot to wishlist">♡</button></div>
-                        <div class="product-info">
-                            <div class="product-category">FRESH VEGETABLES</div>
-                            <h3>Carrot</h3>
-                            <div class="product-buy">
-                                <div class="price">₹40 <small>/ kg</small></div>
-                                <div class="quantity-control"><button class="quantity-minus"
-                                        aria-label="Decrease Carrot quantity">−</button><span>1</span><button
-                                        class="quantity-plus" aria-label="Increase Carrot quantity">+</button></div>
-                            </div><button class="add-cart">Add to cart <span>+</span></button>
-                        </div>
-                    </article>
-                    <article class="product-card" data-product="Broccoli" data-price="80">
-                        <div class="product-photo"><img
-                                src="https://images.unsplash.com/photo-1459411621453-7b03977f4bfc?auto=format&fit=crop&w=560&h=500&q=84"
-                                alt="Fresh green broccoli"><span class="product-badge">FARM PICK</span><button
-                                class="wish-button" aria-label="Add Broccoli to wishlist">♡</button></div>
-                        <div class="product-info">
-                            <div class="product-category">FRESH VEGETABLES</div>
-                            <h3>Broccoli</h3>
-                            <div class="product-buy">
-                                <div class="price">₹80 <small>/ kg</small></div>
-                                <div class="quantity-control"><button class="quantity-minus"
-                                        aria-label="Decrease Broccoli quantity">−</button><span>1</span><button
-                                        class="quantity-plus" aria-label="Increase Broccoli quantity">+</button></div>
-                            </div><button class="add-cart">Add to cart <span>+</span></button>
-                        </div>
-                    </article>
-                    <article class="product-card" data-product="Tomato" data-price="50">
-                        <div class="product-photo"><img
-                                src="https://images.unsplash.com/photo-1546094096-0df4bcaaa337?auto=format&fit=crop&w=560&h=500&q=84"
-                                alt="Ripe red tomatoes"><button class="wish-button"
-                                aria-label="Add Tomato to wishlist">♡</button></div>
-                        <div class="product-info">
-                            <div class="product-category">FRESH VEGETABLES</div>
-                            <h3>Tomato</h3>
-                            <div class="product-buy">
-                                <div class="price">₹50 <small>/ kg</small></div>
-                                <div class="quantity-control"><button class="quantity-minus"
-                                        aria-label="Decrease Tomato quantity">−</button><span>1</span><button
-                                        class="quantity-plus" aria-label="Increase Tomato quantity">+</button></div>
-                            </div><button class="add-cart">Add to cart <span>+</span></button>
-                        </div>
-                    </article>
+                <p id="retail-catalog-status" class="retail-catalog-status" role="status" aria-live="polite">Loading retail products…</p>
+                <div class="product-grid" id="retail-product-grid" aria-live="polite">
                 </div>
             </div>
         </section>
@@ -343,7 +249,7 @@
                     <div class="wholesale-copy">
                         <h2>Freshness in Bulk.<br>Prices That Make Sense.</h2>
                         <p>For retailers, restaurants, hotels<br>and businesses.</p>
-                        <a class="button button-cream" href="mailto:wholesale@fruvego.com">Explore Wholesale
+                        <a class="button button-cream" href="wholesale.html">Explore Wholesale
                             <span>→</span></a>
                     </div>
                     <div class="wholesale-photo"><img
@@ -440,12 +346,13 @@
                     </a>
                 </div>
                 <div class="footer-col">
-                    <h3>Quick Links</h3><a href="#home">Home</a><a href="#wholesale">Wholesale</a><a
+                    <h3>Quick Links</h3><a href="#home">Home</a><a href="wholesale.html">Wholesale</a><a
                         href="#products">Retail</a><a href="#premium">Premium Packages</a><a
                         href="#categories">Combos</a><a href="#about">About</a>
                 </div>
                 <div class="footer-col">
-                    <h3>Customer Support</h3><a href="#footer">FAQs</a><a href="#footer">Shipping Policy</a><a
+                    <h3>Customer Support</h3><a href="account.html">Customer account</a><a href="admin.html">Admin</a><a
+                        href="#footer">FAQs</a><a href="#footer">Shipping Policy</a><a
                         href="#footer">Return Policy</a><a href="#footer">Privacy Policy</a><a href="#footer">Terms
                         &amp; Conditions</a>
                 </div>

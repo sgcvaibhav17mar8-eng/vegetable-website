@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183c2b">
+  <title>Customer Account | FRUVEGO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="admin.css">
+  <script type="module" src="src/account-page.js"></script>
+</head>
+<body class="admin-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><div class="header-inner"><a class="brand" href="index.html#home" aria-label="FRUVEGO home"><img class="brand-logo" src="logo.png" alt="FRUVEGO"></a><nav class="primary-nav"><a class="nav-link" href="index.html#home">Home</a><a class="nav-link" href="wholesale.html">Wholesale</a><a class="nav-link active" href="account.html" aria-current="page">Account</a></nav></div></header>
+  <main class="admin-main page-width" id="main">
+    <header class="admin-heading"><div><p class="eyebrow">YOUR FRUVEGO ACCOUNT</p><h1>Customer account</h1><p>Sign in or create an account to place wholesale orders and track delivery.</p></div><a class="admin-secondary-button" href="wholesale.html">Browse wholesale</a></header>
+    <section class="admin-panel" id="account-auth-panel">
+      <div class="account-tabs"><button type="button" class="account-tab is-active" data-account-mode="signin">Sign in</button><button type="button" class="account-tab" data-account-mode="signup">Create account</button></div>
+      <form id="account-auth-form" class="admin-form">
+        <label>Email<input name="email" type="email" autocomplete="email" required></label>
+        <label>Password<input name="password" type="password" minlength="8" autocomplete="current-password" required></label>
+        <button class="admin-primary-button" id="account-auth-submit" type="submit">Sign in</button>
+      </form>
+    </section>
+    <section class="admin-panel" id="account-orders-panel" hidden>
+      <div class="admin-section-heading"><div><h2 id="account-email"></h2><p>Your wholesale order history.</p></div><button class="admin-secondary-button" id="account-signout" type="button">Sign out</button></div>
+      <div id="account-orders" class="admin-orders"></div>
+      <a class="admin-primary-button" href="wholesale.html">Continue shopping</a>
+    </section>
+    <p class="admin-message" id="account-message" role="status" aria-live="polite"></p>
+  </main>
+</body>
+</html>

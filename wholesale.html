@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#052d12">
+    <meta name="description"
+        content="Source fresh fruits and vegetables in bulk from FRUVEGO. Browse wholesale produce and request a quote.">
+    <title>Wholesale Produce | FRUVEGO</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="wholesale.css">
+    <script type="module" src="src/wholesale-page.js"></script>
+</head>
+
+<body class="wholesale-page">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html#home" aria-label="Fruvego home">
+                <img class="brand-logo" src="logo.png" alt="FRUVEGO — Crafted from nature's finest harvest">
+            </a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"
+                aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+                <a class="nav-link" href="index.html#home">Home</a>
+                <a class="nav-link active" href="wholesale.html" aria-current="page">Wholesale</a>
+                <a class="nav-link" href="index.html#products">Retail</a>
+                <a class="nav-link" href="index.html#premium">Premium Packages</a>
+                <a class="nav-link" href="index.html#categories">Combos</a>
+                <a class="nav-link" href="index.html#about">About</a>
+            </nav>
+            <div class="header-actions">
+                <form class="search-form" id="product-search-form" role="search">
+                    <label class="sr-only" for="product-search">Search wholesale produce</label>
+                    <input id="product-search" type="search" placeholder="Search fresh produce">
+                    <button type="submit" aria-label="Search wholesale produce">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <circle cx="10.8" cy="10.8" r="6.8" />
+                            <path d="m16 16 4.5 4.5" />
+                        </svg>
+                    </button>
+                </form>
+                <a class="icon-button account-link" href="account.html" aria-label="Customer account">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="12" cy="8" r="3.5" />
+                        <path d="M4.5 20c.7-3.7 3.3-5.7 7.5-5.7s6.8 2 7.5 5.7" />
+                    </svg>
+                </a>
+                <a class="icon-button wishlist-header" href="index.html#products" aria-label="Browse retail products">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path
+                            d="M20.2 8.7c0 4.1-8.2 9.5-8.2 9.5S3.8 12.8 3.8 8.7a4.2 4.2 0 0 1 7.5-2.6l.7.9.7-.9a4.2 4.2 0 0 1 7.5 2.6Z" />
+                    </svg>
+                </a>
+                <button class="icon-button cart-button inquiry-trigger" type="button" aria-label="Review inquiry list, 0 items"
+                    aria-haspopup="dialog">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.5a2 2 0 0 0 2-1.6L21 8H6" />
+                        <circle cx="10" cy="20" r="1" />
+                        <circle cx="18" cy="20" r="1" />
+                    </svg>
+                    <span class="cart-count" id="inquiry-count" aria-live="polite">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="wholesale-hero" aria-labelledby="wholesale-title">
+            <div class="wholesale-hero-inner page-width">
+                <div class="wholesale-hero-copy">
+                    <p class="wholesale-eyebrow"><span aria-hidden="true"></span> Wholesale</p>
+                    <h1 id="wholesale-title">Fresh Fruits &amp; Vegetables <em>in Bulk</em></h1>
+                    <p>Partner with us for the freshest produce at the best prices.</p>
+                </div>
+                <div class="wholesale-hero-photo">
+                    <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&amp;fit=crop&amp;w=1200&amp;h=600&amp;q=88"
+                        alt="Fresh fruits and vegetables arranged in market crates" fetchpriority="high">
+                    <div class="bulk-badge"><span>Bulk Orders</span><strong>Welcome</strong></div>
+                </div>
+            </div>
+        </section>
+
+        <div class="wholesale-content page-width">
+            <aside class="wholesale-sidebar" aria-label="Product categories and filters">
+                <section class="sidebar-panel category-panel" aria-labelledby="category-title">
+                    <h2 class="sidebar-title" id="category-title"><span aria-hidden="true">❧</span> Categories</h2>
+                    <div class="category-options" role="group" aria-label="Filter by category">
+                        <button class="category-option is-active" type="button" data-category="all" aria-pressed="true">
+                            <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 9h18l-2 11H5L3 9Z"></path><path d="M7 9 10 4m7 5-3-5M8 13h8"></path></svg></span><span>All Products</span><span class="category-arrow" aria-hidden="true">›</span>
+                        </button>
+                        <button class="category-option" type="button" data-category="fruits" aria-pressed="false">
+                            <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 8c-1.6-2.1-5.5-2-6.8 1.2C3.7 13 6 20 9.5 20c1.2 0 1.8-.7 2.5-.7s1.3.7 2.5.7c3.5 0 5.8-7 4.3-10.8C17.5 6 13.6 5.9 12 8Z"></path><path d="M12 8c0-2.4 1.3-4 3.8-4"></path></svg></span><span>Fruits</span><span class="category-arrow" aria-hidden="true">›</span>
+                        </button>
+                        <button class="category-option" type="button" data-category="vegetables" aria-pressed="false">
+                            <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m5 7 14-2-9 15L5 7Z"></path><path d="m5 7-2-4m3 4L9 3m-3 4 5-1"></path></svg></span><span>Vegetables</span><span class="category-arrow" aria-hidden="true">›</span>
+                        </button>
+                        <button class="category-option" type="button" data-category="seasonal" aria-pressed="false">
+                            <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 4C11 4 5 8.5 5 15a5 5 0 0 0 5 5c6 0 10-6 10-16Z"></path><path d="M5 20c3-4 7-7 12-10"></path></svg></span><span>Seasonal Produce</span><span class="category-arrow" aria-hidden="true">›</span>
+                        </button>
+                    </div>
+                </section>
+
+                <section class="sidebar-panel filter-panel" aria-labelledby="filter-title">
+                    <h2 class="sidebar-title" id="filter-title"><span aria-hidden="true">▽</span> Filter By</h2>
+                    <fieldset class="filter-group">
+                        <legend>Availability</legend>
+                        <label class="filter-check"><input type="checkbox" name="availability" value="available"><span>Available</span></label>
+                        <label class="filter-check"><input type="checkbox" name="availability" value="unavailable"><span>Out of Stock</span></label>
+                    </fieldset>
+                    <fieldset class="filter-group">
+                        <legend>Quality</legend>
+                        <label class="filter-check"><input type="checkbox" name="quality" value="premium"><span>Premium</span></label>
+                        <label class="filter-check"><input type="checkbox" name="quality" value="fresh"><span>Fresh</span></label>
+                    </fieldset>
+                </section>
+
+                <section class="bulk-contact-card" aria-labelledby="bulk-contact-title">
+                    <span class="handshake-icon" aria-hidden="true">
+                        <svg viewBox="0 0 48 48">
+                            <path d="m4 18 9-9 9 2 5-3 8 3 9 8-10 15-7-5-4 3-5-3-4 2-10-13Z"></path>
+                            <path d="m13 9-4 5m13-3-6 7a3 3 0 0 0 4 4l4-3m4-6-7 8a3 3 0 0 0 4 4l3-3m4-8-6 8a3 3 0 0 0 5 3l6-9"></path>
+                        </svg>
+                    </span>
+                    <div>
+                        <h2 id="bulk-contact-title">Need a Bulk Order?</h2>
+                        <a class="contact-link" href="mailto:wholesale@fruvego.com?subject=FRUVEGO%20Wholesale%20Order">
+                            Contact Us <span aria-hidden="true">→</span>
+                        </a>
+                    </div>
+                </section>
+            </aside>
+
+            <section class="wholesale-products" aria-label="Wholesale produce">
+                <div class="products-toolbar">
+                    <p class="result-count" id="result-count" aria-live="polite">Loading wholesale products…</p>
+                    <label class="sort-control" for="product-sort">
+                        <span>Sort by:</span>
+                        <select id="product-sort">
+                            <option value="name-asc">Name: A to Z</option>
+                            <option value="name-desc">Name: Z to A</option>
+                            <option value="price-asc">Price: Low to High</option>
+                            <option value="price-desc">Price: High to Low</option>
+                        </select>
+                    </label>
+                </div>
+                <p class="catalog-status" id="catalog-status" role="status" aria-live="polite">Loading products from Supabase…</p>
+                <div class="wholesale-product-grid" id="wholesale-product-grid" aria-live="polite" hidden></div>
+                <p class="empty-products" id="empty-products" hidden>No produce matches your search or selected filters.</p>
+                <nav class="pagination" id="pagination" aria-label="Product pages"></nav>
+            </section>
+        </div>
+    </main>
+
+    <dialog class="inquiry-dialog" id="inquiry-dialog" aria-labelledby="inquiry-title">
+        <div class="inquiry-dialog-head">
+            <div>
+                <p class="inquiry-kicker">Wholesale request</p>
+                <h2 id="inquiry-title">Your Inquiry List</h2>
+            </div>
+            <button class="dialog-close" type="button" aria-label="Close inquiry list">×</button>
+        </div>
+        <div class="inquiry-items" id="inquiry-items"></div>
+        <p class="inquiry-empty" id="inquiry-empty">Add products to build your wholesale inquiry.</p>
+        <form class="inquiry-submit-form" id="inquiry-submit-form">
+            <div class="inquiry-contact-fields">
+                <label>Business or contact name<input name="contact-name" autocomplete="organization" required></label>
+                <label>Email address<input name="contact-email" type="email" autocomplete="email" required></label>
+                <label>Delivery phone<input name="delivery-phone" type="tel" autocomplete="tel"></label>
+                <label>Delivery address<input name="delivery-address" autocomplete="street-address"></label>
+            </div>
+            <button class="send-inquiry-button" id="send-inquiry-button" type="submit" disabled>Request pricing / Place order</button>
+            <p class="inquiry-note" id="inquiry-note" aria-live="polite">Products without a database price open a quote request. Priced orders require a customer account and are validated by Supabase.</p>
+            <a href="account.html?return=wholesale" class="inquiry-account-link">Sign in or create a customer account</a>
+        </form>
+    </dialog>
+
+    <div class="wholesale-toast" id="wholesale-toast" role="status" aria-live="polite"></div>
+</body>
+
+</html>

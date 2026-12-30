@@ -126,38 +126,6 @@ if (menuToggle && primaryNav) {
   });
 }
 
-document.querySelectorAll(".product-card").forEach((card) => {
-  const quantity = card.querySelector(".quantity-control span");
-  const addButton = card.querySelector(".add-cart");
-
-  card.querySelector(".quantity-minus").addEventListener("click", () => {
-    quantity.textContent = String(Math.max(1, Number(quantity.textContent) - 1));
-  });
-
-  card.querySelector(".quantity-plus").addEventListener("click", () => {
-    quantity.textContent = String(Number(quantity.textContent) + 1);
-  });
-
-  card.querySelector(".wish-button").addEventListener("click", (event) => {
-    const button = event.currentTarget;
-    const isLoved = button.classList.toggle("is-loved");
-    button.textContent = isLoved ? "♥" : "♡";
-    button.setAttribute("aria-pressed", String(isLoved));
-  });
-
-  addButton.addEventListener("click", () => {
-    cartItems += Number(quantity.textContent);
-    cartCount.textContent = String(cartItems);
-    document.querySelector(".cart-button").setAttribute("aria-label", `Shopping cart, ${cartItems} items`);
-    addButton.classList.add("added");
-    addButton.innerHTML = "Added <span>✓</span>";
-    window.setTimeout(() => {
-      addButton.classList.remove("added");
-      addButton.innerHTML = "Add to Cart <span>+</span>";
-    }, 1100);
-  });
-});
-
 document.querySelector(".search-form").addEventListener("submit", (event) => {
   event.preventDefault();
   const query = document.querySelector("#site-search").value.trim().toLowerCase();
